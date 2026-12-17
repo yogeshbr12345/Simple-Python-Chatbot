@@ -40,10 +40,10 @@ This project is a simple text-based chatbot developed using Python. It interacts
 
 6. How to Run
 
-• Install Python 3.
-• Download the chatbot.py file.
-• Open a terminal.
-• Run the following command:
+ • Install Python 3.
+ • Download the chatbot.py file.
+ • Open a terminal.
+ • Run the following command:
 
 "python chatbot.py"
 
